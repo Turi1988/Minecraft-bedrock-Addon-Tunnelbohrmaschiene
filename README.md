@@ -2,7 +2,9 @@
 
 Das Tunnelbohrer-Add-on für Minecraft Bedrock
 
-**Ein einziger Block, ein Menü und ein fertiger Minecart-Tunnel: Die Tunnelgrabmaschine gräbt, baut und beleuchtet ganze Bahnstrecken ganz von allein.**
+**Ein einziger Block, ein Menü und ein fertiger Minecart-Tunnel: Die Tunnelgrabmaschine gräbt, baut und beleuchtet ganze Bahnstrecken ganz von allein.
+
+<img width="256" height="256" alt="54096" src="https://github.com/user-attachments/assets/d5eaaa3d-0e62-49f8-8681-a461a6db18fe" />
 
 ![Textur der Tunnelgrabmaschine](tunnel_grabmaschine_scharf_256.png)
 
